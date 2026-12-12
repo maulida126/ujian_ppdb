@@ -1,0 +1,11 @@
+Aplikasi PPDB SMK PGRI 2 Ponorogo
+
+Menjalankan di XAMPP:
+1. Salin folder proyek ke C:\xampp\htdocs\UJIAN_PPDB (atau gunakan folder htdocs XAMPP kamu).
+2. Jalankan Apache dan MySQL dari XAMPP.
+3. Buat database bernama db_ppdb bila belum ada.
+4. Di phpMyAdmin, pilih db_ppdb lalu impor db_ppdb.sql. Jika tabel pendaftaran sudah ada, langkah impor skema bisa dilewati.
+5. Buka http://localhost/UJIAN_PPDB/ untuk halaman utama. Formulir tersedia di http://localhost/UJIAN_PPDB/daftar.php.
+
+Koneksi bawaan ada di koneksi.php: host 127.0.0.1, user root, password kosong. Sesuaikan jika konfigurasi MySQL kamu berbeda.
+Formulir memvalidasi data di browser dan PHP, menampilkan modal konfirmasi, menolak NISN duplikat, dan menyimpan dengan PDO prepared statement.
